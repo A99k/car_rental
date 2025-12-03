@@ -1,0 +1,28 @@
+[
+    {
+        "id": "0",
+        "renter": {
+            "name": "John Doe",
+            "phone": "1234567890",
+            "address": "123 Main Street"
+        },
+        "car": {
+            "carNumber": "C1000"
+        },
+        "rentStartDate": "01-12-2025",
+        "rentEndDate": "05-12-2025"
+    },
+    {
+        "id": "1",
+        "renter": {
+            "name": "Jane Smith",
+            "phone": "0987654321",
+            "address": "456 Park Avenue"
+        },
+        "car": {
+            "carNumber": "C1002"
+        },
+        "rentStartDate": "02-12-2025",
+        "rentEndDate": "06-12-2025"
+    }
+]

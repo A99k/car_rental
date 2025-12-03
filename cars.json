@@ -1,0 +1,23 @@
+[
+    {
+        "id": "0",
+        "name": "Toyota Corolla",
+        "carNumber": "C1000",
+        "model": "2020",
+        "rentPrice": "50"
+    },
+    {
+        "id": "1",
+        "name": "Honda Civic",
+        "carNumber": "C1001",
+        "model": "2019",
+        "rentPrice": "45"
+    },
+    {
+        "id": "2",
+        "name": "Ford Mustang",
+        "carNumber": "C1002",
+        "model": "2021",
+        "rentPrice": "80"
+    }
+]

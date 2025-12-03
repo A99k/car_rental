@@ -1,0 +1,23 @@
+[
+	{
+		"createdAt" : "1733270400",
+		"id" : "0",
+		"password" : "6953974697546",
+		"role" : "admin",
+		"username" : "admin"
+	},
+	{
+		"createdAt" : "1733270400",
+		"id" : "1",
+		"password" : "6385723665",
+		"role" : "user",
+		"username" : "user1"
+	},
+	{
+		"createdAt" : "1764729883",
+		"id" : "2",
+		"password" : "869977362",
+		"role" : "admin",
+		"username" : "Ankit Kumar"
+	}
+]
